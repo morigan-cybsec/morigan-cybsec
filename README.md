@@ -32,7 +32,30 @@ Os repositórios guardam a documentação de cada projeto. O código não é pú
 
 ## Ferramentas
 
-Python · FastAPI · PostgreSQL · DuckDB · Redis · Docker · nginx · JavaScript · Playwright · pytest · Git
+**Back-end e dados:** Python · FastAPI · PostgreSQL · pgvector · DuckDB · Redis · SQL · APIs REST
+
+**Front-end:** JavaScript · HTML · CSS · React
+
+**Infra e entrega:** Linux · systemd · Docker · Docker Compose · nginx · HTTPS · Git · GitHub
+
+**Qualidade:** pytest · Playwright · testes de regressão · avaliação de LLM por gabarito
+
+**IA:** LangChain · LangGraph · RAG · agentes com tool calling · Claude · Gemini · Groq · Cloudflare AI · n8n
+
+**Segurança:** Nmap · Wapiti · curl · Wireshark/tshark · Scapy · hashcat · binwalk · OWASP Top 10 · OWASP Top 10 para LLM · CVSS · injeção de prompt (direta e indireta) · controle de acesso quebrado (IDOR, sessão e cabeçalho forjados) · autorização em código e menor privilégio · minimização de dados (LGPD)
+
+## Estudos
+
+
+**Projetos**
+- [agente-orientador-seguranca](https://github.com/morigan-cybsec/agente-orientador-seguranca) — agente LangChain/LangGraph com falhas de segurança propositais (prompt injection, cookie e cabeçalho forjados, IDOR, vazamento de segredo) e a correção em código. Duas fases, antes e depois, com os ataques medidos em dois modelos e a autorização checada em código.
+- [agente-orientador-langchain](https://github.com/morigan-cybsec/agente-orientador-langchain) — agente de orientação acadêmica em LangChain, mostrando a evolução de um agente em fases, com registro da variação das respostas entre execuções.
+
+**Certificados**
+- Alura — [LangChain: desenvolva agentes de inteligência artificial](https://cursos.alura.com.br/certificate/33d8eb7d-ad64-4a09-b88b-ece896259565)
+- Alura — [LangChain e Python: criando ferramentas com a OpenAI](https://cursos.alura.com.br/certificate/ef085df7-049d-4747-bb69-19cd9c38bd76)
+- Alura — [Cibersegurança: conhecendo os usos de IA para segurança](https://cursos.alura.com.br/certificate/094a12f1-e51f-42da-96c0-48e8a022afd9)
+- Alura — [Flash Skills: automação de processos com n8n e IA](https://cursos.alura.com.br/certificate/f858b157-01c8-43e3-87fa-73a0394d8435)
 
 ## Contato
 
