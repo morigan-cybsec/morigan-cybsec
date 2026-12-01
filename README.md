@@ -2,6 +2,8 @@
 
 Estudante de cibersegurança e desenvolvedor. Construo sistemas que ficam no ar de verdade e escrevo sobre as falhas que encontro neles.
 
+> **Prefere ver em vez de ler?** O mesmo conteúdo desta página está no meu portfólio, **[morigan-cybsec.osmio.tech](https://morigan-cybsec.osmio.tech)**, separado por áreas (Cyber Security, Code, Cloud e IA), com os projetos, CTFs e certificados ligados a cada habilidade. Como navegar por ele: [guia](https://github.com/morigan-cybsec/portfolios/blob/main/morigan-cybsec/README.md#como-navegar).
+
 ## Competências
 
 | Área | O que eu faço | Onde dá para ver |
@@ -23,6 +25,16 @@ Os repositórios guardam a documentação de cada projeto. O código não é pú
 | **[Algory](https://github.com/morigan-cybsec/algory)** | Analista de dados com IA para pequenas e médias empresas. A pessoa envia uma planilha, recebe o dashboard e pergunta em português | [algory.osmio.tech](https://algory.osmio.tech) (beta) |
 | **[Flux](https://github.com/morigan-cybsec/flux-demo)** | Gestor de processos. Mostra os fluxos de cada área, onde o trabalho trava e quanto custa cada gargalo | [demoflux.osmio.tech](https://demoflux.osmio.tech) |
 | **[Quasar](https://github.com/morigan-cybsec/quasar-demo)** | ERP comercial para captação e conversão de clientes, do lead ao contrato assinado | [demoquasar.osmio.tech](https://demoquasar.osmio.tech) |
+| **[Portfólio](https://github.com/morigan-cybsec/portfolios/tree/main/morigan-cybsec)** | Este portfólio, em forma de monitor de tubo: trilhas de Cyber e Code, um Windows 95, CTFs, projetos e certificados. Conteúdo em Markdown, publicado por um painel próprio | [morigan-cybsec.osmio.tech](https://morigan-cybsec.osmio.tech) |
+| **[Lune Frois](https://github.com/morigan-cybsec/portfolios/tree/main/lune-frois)** | Portfólio de uma diretora de arte: Windows 95, dither em WebGL e a identidade visual dela. Ela publica sozinha por um painel com prévia ao vivo | [lunefrois.osmio.tech](https://lunefrois.osmio.tech) |
+
+### Como o portfólio foi feito
+
+- **Front-end:** React, Three.js (modelos 3D em glTF, carregados só quando a tela chega perto), shaders WebGL, JavaScript, HTML e CSS, com versão própria para celular. Empacotado com esbuild num arquivo só.
+- **Conteúdo:** arquivos Markdown num repositório privado. Um script em Python monta e confere tudo antes de publicar.
+- **Painel:** servidor em Python, sem banco de dados, com senha em PBKDF2, sessão em cookie HttpOnly, limite de tentativas e checagem de origem.
+- **Infra:** VPS Linux, nginx em Docker sem root e com sistema de arquivos só leitura, HTTPS com certbot, compressão gzip. Cada atualização é um instalador que guarda cópia, confere o site como visitante e sabe desfazer.
+- **Testes:** Playwright em várias larguras de tela (de 285 px ao computador), conferindo estouro de layout, links e navegação antes de cada versão.
 
 ## Como eu trabalho
 
@@ -34,7 +46,7 @@ Os repositórios guardam a documentação de cada projeto. O código não é pú
 
 **Back-end e dados:** Python · FastAPI · PostgreSQL · pgvector · DuckDB · Redis · SQL · APIs REST
 
-**Front-end:** JavaScript · HTML · CSS · React
+**Front-end:** JavaScript · HTML · CSS · React · Three.js · WebGL · esbuild
 
 **Infra e entrega:** Linux · systemd · Docker · Docker Compose · nginx · HTTPS · Git · GitHub
 
