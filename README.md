@@ -1,4 +1,4 @@
-﻿# Morigan Ventrici
+# Morigan Ventrici
 
 Estudante de cibersegurança e desenvolvedor. Construo sistemas que ficam no ar de verdade e escrevo sobre as falhas que encontro neles.
 
