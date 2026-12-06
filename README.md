@@ -1,4 +1,4 @@
-# Morigan Ventrici
+﻿# Morigan Ventrici
 
 Estudante de cibersegurança e desenvolvedor. Construo sistemas que ficam no ar de verdade e escrevo sobre as falhas que encontro neles.
 
@@ -13,18 +13,20 @@ Estudante de cibersegurança e desenvolvedor. Construo sistemas que ficam no ar 
 | **Segurança de aplicação** | Achar, explorar e corrigir falhas; defesa contra injeção de prompt; isolamento de dados; auditoria de bibliotecas | [security-writeups](https://github.com/morigan-cybsec/security-writeups) · [segurança do Algory](https://github.com/morigan-cybsec/algory/blob/main/docs/seguranca.md) |
 | **CTFs** | Forense, logs, redes, esteganografia, criptografia e firmware IoT, com o raciocínio e os comandos de cada desafio, sem flags | [ctf-writeups](https://github.com/morigan-cybsec/ctf-writeups) |
 | **Testes** | Testes automáticos (pytest), testes de tela em navegador (Playwright) e bateria de checagens no servidor a cada versão | [Estudo de caso](https://github.com/morigan-cybsec/algory/blob/main/docs/estudo-de-caso.md) |
+| **CI/CD** | Pipelines no GitHub Actions com gates obrigatórios (lint, testes, build da imagem), ruleset na branch principal, dependências travadas por hash, Dependabot, release por tag com imagem no GHCR e decisões registradas em ADRs | [uptime-monitor](https://github.com/morigan-cybsec/uptime-monitor) · [ADRs](https://github.com/morigan-cybsec/uptime-monitor/tree/main/docs/adr) |
 | **Infra** | Deploy em VPS com Docker e nginx, HTTPS, cópia de segurança, alertas de queda e de gasto | [Arquitetura](https://github.com/morigan-cybsec/algory/blob/main/docs/tecnico/arquitetura.md) |
 | **Front-end** | Telas em JavaScript, HTML e CSS, com versão para celular | [Como usar o Algory](https://github.com/morigan-cybsec/algory/blob/main/docs/uso.md) |
 
 ## Projetos
 
-Os repositórios guardam a documentação de cada projeto. O código não é público, porque são sistemas no ar.
+Os repositórios guardam a documentação de cada projeto. O código não é público, porque são sistemas no ar. A exceção é o uptime-monitor, que é aberto.
 
 | | O que é | Onde ver |
 |---|---|---|
 | **[Algory](https://github.com/morigan-cybsec/algory)** | Analista de dados com IA para pequenas e médias empresas. A pessoa envia uma planilha, recebe o dashboard e pergunta em português | [algory.osmio.tech](https://algory.osmio.tech) (beta) |
 | **[Flux](https://github.com/morigan-cybsec/flux-demo)** | Gestor de processos. Mostra os fluxos de cada área, onde o trabalho trava e quanto custa cada gargalo | [demoflux.osmio.tech](https://demoflux.osmio.tech) |
 | **[Quasar](https://github.com/morigan-cybsec/quasar-demo)** | ERP comercial para captação e conversão de clientes, do lead ao contrato assinado | [demoquasar.osmio.tech](https://demoquasar.osmio.tech) |
+| **[uptime-monitor](https://github.com/morigan-cybsec/uptime-monitor)** | Monitor de disponibilidade das demos acima, com página de status. Checagens a cada ~15 min pelo GitHub Actions, proteção contra SSRF e histórico publicado no GitHub Pages | [página de status](https://morigan-cybsec.github.io/uptime-monitor/) |
 | **[Portfólio](https://github.com/morigan-cybsec/portfolios/tree/main/morigan-cybsec)** | Este portfólio, em forma de monitor de tubo: trilhas de Cyber e Code, um Windows 95, CTFs, projetos e certificados. Conteúdo em Markdown, publicado por um painel próprio | [morigan-cybsec.osmio.tech](https://morigan-cybsec.osmio.tech) |
 | **[Lune Frois](https://github.com/morigan-cybsec/portfolios/tree/main/lune-frois)** | Portfólio de uma diretora de arte: Windows 95, dither em WebGL e a identidade visual dela. Ela publica sozinha por um painel com prévia ao vivo | [lunefrois.osmio.tech](https://lunefrois.osmio.tech) |
 
@@ -48,9 +50,9 @@ Os repositórios guardam a documentação de cada projeto. O código não é pú
 
 **Front-end:** JavaScript · HTML · CSS · React · Three.js · WebGL · esbuild
 
-**Infra e entrega:** Linux · systemd · Docker · Docker Compose · nginx · HTTPS · Git · GitHub
+**Infra e entrega:** Linux · systemd · Docker · Docker Compose · nginx · HTTPS · Git · GitHub · GitHub Actions · GitHub Pages · GHCR · Dependabot · pip-tools
 
-**Qualidade:** pytest · Playwright · testes de regressão · avaliação de LLM por gabarito
+**Qualidade:** pytest · ruff · Playwright · testes de regressão · avaliação de LLM por gabarito
 
 **IA:** LangChain · LangGraph · RAG · agentes com tool calling · Claude · Gemini · Groq · Cloudflare AI · n8n
 
@@ -60,10 +62,12 @@ Os repositórios guardam a documentação de cada projeto. O código não é pú
 
 
 **Projetos**
+- [uptime-monitor](https://github.com/morigan-cybsec/uptime-monitor) — projeto do curso de CI/CD da Alura, feito do zero só com PRs: 21 PRs, gates de lint, testes e build, lockfile com hash, Dependabot, release por tag no GHCR e página de status no ar. Os problemas reais do caminho (uma dependência que quebrou a branch principal, o agendador do Actions pulando execuções) estão registrados em [9 ADRs](https://github.com/morigan-cybsec/uptime-monitor/tree/main/docs/adr).
 - [agente-orientador-seguranca](https://github.com/morigan-cybsec/agente-orientador-seguranca) — agente LangChain/LangGraph com falhas de segurança propositais (prompt injection, cookie e cabeçalho forjados, IDOR, vazamento de segredo) e a correção em código. Duas fases, antes e depois, com os ataques medidos em dois modelos e a autorização checada em código.
 - [agente-orientador-langchain](https://github.com/morigan-cybsec/agente-orientador-langchain) — agente de orientação acadêmica em LangChain, mostrando a evolução de um agente em fases, com registro da variação das respostas entre execuções.
 
 **Certificados**
+- Alura — [CI/CD e DevOps: implementar pipelines automatizados e seguros](https://cursos.alura.com.br/certificate/358bac8c-efa4-4882-a975-c2b396dfd88d)
 - Alura — [LangChain: desenvolva agentes de inteligência artificial](https://cursos.alura.com.br/certificate/33d8eb7d-ad64-4a09-b88b-ece896259565)
 - Alura — [LangChain e Python: criando ferramentas com a OpenAI](https://cursos.alura.com.br/certificate/ef085df7-049d-4747-bb69-19cd9c38bd76)
 - Alura — [Cibersegurança: conhecendo os usos de IA para segurança](https://cursos.alura.com.br/certificate/094a12f1-e51f-42da-96c0-48e8a022afd9)
