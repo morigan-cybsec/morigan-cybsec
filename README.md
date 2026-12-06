@@ -68,6 +68,8 @@ Os repositórios guardam a documentação de cada projeto. O código não é pú
 
 **Certificados**
 - Alura — [CI/CD e DevOps: implementar pipelines automatizados e seguros](https://cursos.alura.com.br/certificate/358bac8c-efa4-4882-a975-c2b396dfd88d)
+- Alura — [AWS Certified Cloud Practitioner: Domain 1 e 2](https://cursos.alura.com.br/certificate/1ac118c7-206c-4203-8eaf-949c62861f95) (curso preparatório para a certificação)
+- Alura — [AWS Certified Cloud Practitioner: Domain 3 e 4](https://cursos.alura.com.br/certificate/df899a66-a406-4a81-b65c-4b288c27289d) (curso preparatório para a certificação)
 - Alura — [LangChain: desenvolva agentes de inteligência artificial](https://cursos.alura.com.br/certificate/33d8eb7d-ad64-4a09-b88b-ece896259565)
 - Alura — [LangChain e Python: criando ferramentas com a OpenAI](https://cursos.alura.com.br/certificate/ef085df7-049d-4747-bb69-19cd9c38bd76)
 - Alura — [Cibersegurança: conhecendo os usos de IA para segurança](https://cursos.alura.com.br/certificate/094a12f1-e51f-42da-96c0-48e8a022afd9)
