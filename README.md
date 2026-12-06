@@ -2,7 +2,7 @@
 
 Estudante de cibersegurança e desenvolvedor. Construo sistemas que ficam no ar de verdade e escrevo sobre as falhas que encontro neles.
 
-> **Prefere ver em vez de ler?** O mesmo conteúdo desta página está no meu portfólio, **[morigan-cybsec.osmio.tech](https://morigan-cybsec.osmio.tech)**, separado por áreas (Cyber Security, Code, Cloud e IA), com os projetos, CTFs e certificados ligados a cada habilidade. Como navegar por ele: [guia](https://github.com/morigan-cybsec/portfolios/blob/main/morigan-cybsec/README.md#como-navegar).
+> **Prefere ver em vez de ler?** O mesmo conteúdo desta página está no meu portfólio, **[morigan-cybsec.osmio.tech](https://morigan-cybsec.osmio.tech)**, separado por áreas (Cyber Security, Code, Infra & DevOps e IA), com os projetos, CTFs e certificados ligados a cada habilidade. Como navegar por ele: [guia](https://github.com/morigan-cybsec/portfolios/blob/main/morigan-cybsec/README.md#como-navegar).
 
 ## Competências
 
